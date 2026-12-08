@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Online Tegar</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    header {
+      background: #146c43;
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .produk {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 8px #00000012;
+    }
+
+    .produk img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .harga {
+      color: #146c43;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    button {
+      background: #146c43;
+      color: white;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 8px;
+      width: 100%;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+    }
+
+    @media (min-width: 600px) {
+      .daftar-produk {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TOKO TEGAR</h1>
+    <p>Selamat datang di toko online kami!</p>
+  </header>
+
+  <main class="container">
+    <h2>Daftar Produk</h2>
+
+    <div class="daftar-produk">
+
+      <div class="produk">
+        <img src="https://placehold.co/600x400?text=Produk+1" alt="Produk 1">
+        <h3>Produk Pertama</h3>
+        <p>Produk berkualitas dengan harga terjangkau.</p>
+        <p class="harga">Rp50.000</p>
+        <button onclick="pesan('Produk Pertama')">
+          Pesan Sekarang
+        </button>
+      </div>
+
+      <div class="produk">
+        <img src="https://placehold.co/600x400?text=Produk+2" alt="Produk 2">
+        <h3>Produk Kedua</h3>
+        <p>Produk pilihan untuk kebutuhan Anda.</p>
+        <p class="harga">Rp75.000</p>
+        <button onclick="pesan('Produk Kedua')">
+          Pesan Sekarang
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Toko Tegar
+  </footer>
+
+  <script>
+    function pesan(namaProduk) {
+      const nomor = "628xxxxxxxxxx";
+      const pesan = "Halo, saya ingin memesan " + namaProduk;
+      const url = "https://wa.me/" + nomor +
+        "?text=" + encodeURIComponent(pesan);
+
+      window.open(url, "_blank");
+    }
+  </script>
+
+</body>
+</html>
